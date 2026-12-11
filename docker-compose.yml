@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile
+    environment:
+      FORGEX_DATABASE_URL: sqlite:///./data/forge_x.db
+      FORGEX_EVIDENCE_ROOT: ./data/evidence
+    ports: ["8000:8000"]
+    volumes: ["./data:/app/data"]
+
