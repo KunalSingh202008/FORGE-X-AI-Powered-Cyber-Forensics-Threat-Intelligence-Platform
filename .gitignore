@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.run/
+*.py[cod]
+*.egg-info/
+*.tsbuildinfo
+node_modules/
+dist/
+data/evidence/
+data/*.db
+*.sqlite3
+coverage/
+
