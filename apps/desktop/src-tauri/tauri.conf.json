@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FORGE-X",
+  "version": "0.1.0",
+  "identifier": "com.forgex.desktop",
+  "build": { "beforeDevCommand": "npm --prefix ../web run dev", "beforeBuildCommand": "npm --prefix ../web run build", "devUrl": "http://localhost:5173", "frontendDist": "../../web/dist" },
+  "app": { "windows": [{ "title": "FORGE-X", "width": 1440, "height": 900, "minWidth": 1000, "minHeight": 700 }], "security": { "csp": "default-src 'self'; connect-src 'self' http://localhost:8000 http://127.0.0.1:8000" } },
+  "bundle": { "active": true, "targets": "all" }
+}
